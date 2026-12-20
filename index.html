@@ -1,276 +1,374 @@
 <!doctype html>
-<html lang="de" class="h-full">
- <head>
-  <meta charset="UTF-8">
-  <script>
-if (location.hostname === "marioljevar.com" ||
-    location.hostname === "www.marioljevar.com" ||
-    location.hostname === "ljevar-interim.com" ||
-    location.hostname === "www.ljevar-interim.com") {
-  window.location.href = "https://ljevar-executive.com";
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mario Ljevar – Vertriebs-Due-Diligence</title>
+<meta name="description" content="Commercial Due Diligence für Unternehmenskäufe und Finanzierungen im Mittelstand. Welcher Umsatz bleibt, wenn der Verkäufer geht?">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="icon" type="image/png" sizes="512x512" href="/favicon.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta property="og:title" content="Mario Ljevar | Vertriebs-Due-Diligence">
+<meta property="og:description" content="Commercial Due Diligence für Unternehmenskäufe und Finanzierungen im Mittelstand. Über 20 Jahre Vertriebsverantwortung, zuletzt als Senior Vice President Sales.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://ljevar-executive.com">
+<meta property="og:image" content="https://ljevar-executive.com/preview.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+/* Keine externen Schriften oder Dienste: Die Seite lädt nichts von Dritten. */
+:root{
+  --ground:#F6F5F1; --paper:#FFFFFF; --ink:#16181A; --text:#2B2F33; --muted:#5A5F66;
+  --rule:#D9D6CE; --rule-soft:#E8E5DE; --band:#ECEAE4; --link:#1F3A5F;
+  --red:#B3261E; --amber:#F2C14E; --green:#2E6B3A;
+  --serif:"Iowan Old Style","Charter","Bitstream Charter","Sitka Text",Cambria,Georgia,serif;
+  --sans:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+  --mono:ui-monospace,"SF Mono",Menlo,Consolas,"Liberation Mono",monospace;
 }
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--ground);color:var(--ink);font-family:var(--sans);font-size:17px;line-height:1.6}
+a{color:var(--link)} a:hover{color:#0F2440}
+.wrap{max-width:1120px;margin:0 auto;padding:0 32px}
+.label{font-family:var(--mono);font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin:0 0 16px}
+h1,h2{font-family:var(--serif);font-weight:600;letter-spacing:-.01em}
+h2{font-size:36px;line-height:1.15;margin:0 0 16px}
+h3{font-size:20px;font-weight:600;margin:0 0 8px}
+section{border-top:1px solid var(--rule)}
+.pad{padding-top:80px;padding-bottom:80px}
+.white{background:var(--paper)}
+.btn{display:inline-block;text-decoration:none;padding:14px 24px;font-weight:500;font-size:16px;border-radius:2px;border:1px solid var(--ink)}
+.btn-dark{background:var(--ink);color:var(--ground)} .btn-dark:hover{background:#000;color:var(--ground)}
+.btn-line{color:var(--ink)} .btn-line:hover{background:var(--ink);color:var(--ground)}
+
+/* Kopf */
+header{border-bottom:1px solid var(--rule)}
+nav{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px 28px;padding:18px 0}
+.brand{font-family:var(--serif);font-weight:600;font-size:21px;color:var(--ink);text-decoration:none}
+.navlinks{display:flex;flex-wrap:wrap;gap:4px 24px;font-size:15px}
+.navlinks a{color:var(--ink);text-decoration:none;padding:10px 0}
+.navlinks a:hover{text-decoration:underline}
+
+/* Einstieg */
+.hero{display:flex;flex-wrap:wrap;gap:56px;align-items:flex-start;padding:88px 0 80px}
+.hero-text{flex:999 1 480px;min-width:0}
+.hero h1{font-size:clamp(38px,6vw,60px);line-height:1.06;margin:0 0 24px}
+.lead{font-size:21px;line-height:1.5;color:var(--text);margin:0 0 32px;max-width:34em}
+.actions{display:flex;flex-wrap:wrap;gap:14px}
+.card{flex:1 1 360px;min-width:0;background:var(--paper);border:1px solid var(--rule);padding:26px 28px 20px}
+.card-head{display:flex;justify-content:space-between;gap:12px;border-bottom:1px solid var(--ink);padding-bottom:12px;font-family:var(--mono);font-size:12px;letter-spacing:.06em;text-transform:uppercase}
+.card-head span:last-child{color:var(--muted);text-transform:none;letter-spacing:0}
+.row{display:flex;gap:14px;padding:15px 0;border-bottom:1px solid var(--rule-soft)}
+.row:last-child{border-bottom:none;padding-bottom:4px}
+.tag{flex:0 0 auto;font-family:var(--mono);font-size:12px;font-weight:600;padding:0 8px;height:22px;line-height:22px}
+.t-red{background:var(--red);color:#fff} .t-amber{background:var(--amber);color:var(--ink)} .t-green{background:var(--green);color:#fff}
+.row p{margin:0;font-size:14px;color:var(--muted);line-height:1.45}
+.row strong{display:block;font-size:15px;color:var(--ink)}
+
+/* Lücke */
+.gap{display:flex;flex-wrap:wrap;gap:24px 56px;align-items:baseline}
+.gap h2{flex:1 1 320px;margin:0}
+.gap p{flex:999 1 520px;margin:0;font-size:19px;color:var(--text)}
+
+/* Drei Fragen */
+.three{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:40px;margin-top:40px}
+.num{font-family:var(--mono);font-size:13px;color:var(--muted);margin:0 0 10px;border-top:3px solid var(--ink);padding-top:12px}
+.three p{margin:0;color:var(--text)}
+.extra{margin-top:48px;background:var(--band);padding:24px 28px;display:flex;flex-wrap:wrap;gap:8px 32px;align-items:baseline}
+.extra h3{margin:0;flex:0 0 auto}
+.extra p{margin:0;flex:1 1 420px;color:var(--text);font-size:16px}
+
+/* Für wen */
+.who{margin-top:32px;border-top:1px solid var(--ink)}
+.who-row{display:flex;flex-wrap:wrap;gap:6px 40px;padding:20px 0;border-bottom:1px solid var(--rule)}
+.who-row h3{flex:0 0 300px;margin:0;font-size:18px}
+.who-row p{flex:1 1 380px;margin:0;color:var(--text)}
+
+/* Ergebnis und Grundsätze */
+.split{display:flex;flex-wrap:wrap;gap:48px 64px}
+.split > div{flex:1 1 420px;min-width:0}
+.list{list-style:none;margin:0;padding:0;border-top:1px solid var(--ink)}
+.list li{padding:13px 0;border-bottom:1px solid var(--rule);display:flex;gap:16px}
+.list li span:first-child{font-family:var(--mono);color:var(--muted);flex:0 0 24px}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:16px;margin-top:40px}
+.steps div{border-top:3px solid var(--ink);padding-top:12px}
+.steps strong{display:block}
+.steps span{font-size:15px;color:var(--muted)}
+
+/* Musterbefund */
+.dark{background:var(--ink);color:var(--ground);border-top:none}
+.dark .inner{display:flex;flex-wrap:wrap;gap:24px 32px;justify-content:space-between;align-items:center;padding:64px 0}
+.dark h2{margin:0 0 8px}
+.dark p{margin:0;color:#D6D3CC;font-size:18px;max-width:36em}
+.btn-light{background:var(--ground);color:var(--ink);border-color:var(--ground)} .btn-light:hover{background:#fff;color:var(--ink)}
+
+/* Über mich */
+.about{display:flex;flex-wrap:wrap;gap:40px 56px}
+.portrait{flex:0 0 220px}
+.portrait img,.portrait .ph{width:220px;height:275px;object-fit:cover;display:block;background:#E3E0D8;filter:none}
+.portrait .ph{display:flex;align-items:center;justify-content:center;font-family:var(--mono);font-size:12px;color:var(--muted)}
+.about-text{flex:999 1 520px;min-width:0}
+.about-text p{font-size:18px;color:var(--text);margin:0 0 18px}
+.cv{border-top:1px solid var(--ink);font-size:16px;margin-top:28px}
+.cv div{display:flex;flex-wrap:wrap;gap:2px 24px;padding:11px 0;border-bottom:1px solid var(--rule)}
+.cv span:first-child{flex:0 0 130px;font-family:var(--mono);font-size:14px;color:var(--muted)}
+.cv span:last-child{flex:1 1 300px}
+
+/* Kontakt */
+.contact a{font-size:19px;padding:8px 0;display:inline-block}
+.contact-links{display:flex;flex-wrap:wrap;gap:8px 48px;margin-top:24px}
+
+/* Rechtliches */
+.legal{font-size:15px;color:var(--text)}
+.legal h2{font-size:26px}
+.legal h3{font-size:16px;margin-top:24px}
+.legal p{margin:0 0 10px;max-width:46em}
+footer{border-top:1px solid var(--rule);font-size:14px;color:var(--muted)}
+footer .inner{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;padding:28px 0}
+footer a{color:var(--muted)}
+
+/* Cookie-Hinweis */
+#notice{position:fixed;left:16px;right:16px;bottom:16px;max-width:560px;margin:0 auto;background:var(--ink);color:var(--ground);padding:16px 18px;display:none;gap:12px 20px;align-items:center;flex-wrap:wrap;font-size:15px;line-height:1.45;box-shadow:0 4px 16px rgba(0,0,0,.18);z-index:10}
+#notice p{margin:0;flex:1 1 300px}
+#notice a{color:#fff}
+#notice button{font:inherit;font-weight:500;background:var(--ground);color:var(--ink);border:none;padding:10px 18px;min-height:44px;cursor:pointer;border-radius:2px}
+
+@media (max-width:640px){
+  .wrap{padding:0 20px}
+  .pad{padding-top:56px;padding-bottom:56px}
+  .hero{padding:56px 0}
+  h2{font-size:30px}
+  .who-row h3{flex-basis:100%}
+}
+</style>
+</head>
+<body>
+
+<header>
+<div class="wrap">
+<nav aria-label="Hauptnavigation">
+<a class="brand" href="#start">Mario Ljevar</a>
+<div class="navlinks">
+<a href="#leistung">Leistung</a>
+<a href="#fuer-wen">Für wen</a>
+<a href="#ueber-mich">Über mich</a>
+<a href="#kontakt">Kontakt</a>
+</div>
+</nav>
+</div>
+</header>
+
+<main id="start">
+
+<div class="wrap">
+<div class="hero">
+<div class="hero-text">
+<p class="label">Vertriebs-Due-Diligence · Mittelstand · DACH</p>
+<h1>Welcher Umsatz bleibt, wenn der Verkäufer geht?</h1>
+<p class="lead">Commercial Due Diligence für Unternehmenskäufe und Finanzierungen im Mittelstand. Unabhängig, ohne Erfolgshonorar, in zehn Werktagen.</p>
+<div class="actions">
+<a class="btn btn-dark" href="mailto:mario@ljevar-executive.com?subject=Anfrage%20Vertriebs-Due-Diligence">Anlass schildern</a>
+<a class="btn btn-line" href="mailto:mario@ljevar-executive.com?subject=Musterbefund">Musterbefund anfordern</a>
+</div>
+</div>
+
+<aside class="card" aria-label="Fiktives Beispiel eines Befunds">
+<div class="card-head"><span>Befund · Auszug</span><span>Fiktives Beispiel</span></div>
+<div class="row"><span class="tag t-red">ROT</span><div><strong>Neukundenwachstum +40 % p. a.</strong><p>Liegt weit über allem, was das Unternehmen je erreicht hat.</p></div></div>
+<div class="row"><span class="tag t-red">ROT</span><div><strong>Übergabe ohne Umsatzverlust</strong><p>61 % des Umsatzes hängen an einer Person.</p></div></div>
+<div class="row"><span class="tag t-amber">GELB</span><div><strong>Top-3-Kunden bleiben</strong><p>Zwei der drei Verträge laufen vor Planende aus.</p></div></div>
+<div class="row"><span class="tag t-green">GRÜN</span><div><strong>Preiserhöhung 4 % p. a.</strong><p>Zweimal ohne Kundenverlust durchgesetzt.</p></div></div>
+</aside>
+</div>
+</div>
+
+<section class="white" aria-labelledby="luecke">
+<div class="wrap pad">
+<div class="gap">
+<h2 id="luecke">Die Lücke in jeder Transaktion</h2>
+<p>Finanzen, Steuern und Recht werden geprüft. Der Umsatzplan, auf dem der Kaufpreis beruht, wird meist nur gelesen. In den Transaktionsteams fehlt dafür oft die Vertriebserfahrung, und fast immer die Zeit. Das Controlling prüft, ob der Plan rechnerisch stimmt. Ich prüfe, ob er im Markt eintritt.</p>
+</div>
+</div>
+</section>
+
+<section id="leistung" aria-labelledby="leistung-h">
+<div class="wrap pad">
+<p class="label">Leistung</p>
+<h2 id="leistung-h">Drei Fragen, eine klare Antwort</h2>
+<div class="three">
+<div>
+<p class="num">01</p>
+<h3>Hält der Plan?</h3>
+<p>Welche Annahmen des Umsatzplans tragen und welche nicht. Mit einem bereinigten Plan, auf den Sie sich stützen können.</p>
+</div>
+<div>
+<p class="num">02</p>
+<h3>Woran hängt der Umsatz?</h3>
+<p>An welchen Menschen der Umsatz hängt, im Unternehmen und außerhalb. Und was davon nach dem Eigentümerwechsel bleibt.</p>
+</div>
+<div>
+<p class="num">03</p>
+<h3>Woher kommt das Wachstum?</h3>
+<p>Ob das Unternehmen wächst, weil der Markt wächst, weil es Anteile gewinnt oder weil es nur die Preise erhöht.</p>
+</div>
+</div>
+<div class="extra">
+<h3>Auf Wunsch</h3>
+<p>Ein separates Memo nur für den Käufer: Potenziale jenseits des vorgelegten Plans. Getrennt vom Befund, damit dieser unabhängig bleibt.</p>
+</div>
+</div>
+</section>
+
+<section id="fuer-wen" class="white" aria-labelledby="fuerwen-h">
+<div class="wrap pad">
+<p class="label">Für wen</p>
+<h2 id="fuerwen-h">Ihr Nutzen</h2>
+<div class="who">
+<div class="who-row"><h3>Käufer und Unternehmensgruppen</h3><p>Sie wissen vor dem Signing, welcher Teil des Kaufpreises auf belastbarem Umsatz steht, und verhandeln entsprechend.</p></div>
+<div class="who-row"><h3>Banken und Finanzierer</h3><p>Eine unabhängige zweite Meinung zur Umsatzseite, bevor Sie eine Übernahme oder Sanierung finanzieren.</p></div>
+<div class="who-row"><h3>Due-Diligence- und Transaktionsberater</h3><p>Die kommerzielle Prüfung als Baustein in Ihrem Mandat, ohne eigenes Vertriebsteam vorzuhalten.</p></div>
+<div class="who-row"><h3>Wirtschaftsprüfer und Steuerberater</h3><p>Sie ergänzen Ihre Financial Due Diligence um die Frage, die Ihre Mandanten nach den Zahlen stellen.</p></div>
+<div class="who-row"><h3>Wirtschafts- und Anwaltskanzleien</h3><p>Fundierte kommerzielle Befunde für Verhandlungen, Garantien und Kaufpreismechanismen.</p></div>
+</div>
+</div>
+</section>
+
+<section aria-labelledby="ergebnis-h">
+<div class="wrap pad">
+<div class="split">
+<div>
+<p class="label">Ergebnis</p>
+<h2 id="ergebnis-h">Was Sie in der Hand haben</h2>
+<ul class="list">
+<li><span>1</span><span>Einen schriftlichen Befund, lesbar für Käufer, Bank und Berater</span></li>
+<li><span>2</span><span>Eine Bewertung jeder wesentlichen Planannahme</span></li>
+<li><span>3</span><span>Einen bereinigten Plan mit Basis- und Downside-Szenario</span></li>
+<li><span>4</span><span>Die Fragen, die Sie in Verhandlung oder Kreditkomitee stellen sollten</span></li>
+<li><span>5</span><span>Eine persönliche Besprechung des Befunds</span></li>
+</ul>
+</div>
+<div>
+<p class="label">Grundsätze</p>
+<h2>Wie ich arbeite</h2>
+<ul class="list">
+<li><span>–</span><span>Unabhängig: kein Erfolgshonorar, keine Provision</span></li>
+<li><span>–</span><span>Vertraulich: Zugang und Umfang werden vorab mit allen Beteiligten vereinbart</span></li>
+<li><span>–</span><span>Festpreis nach einem kurzen Erstgespräch</span></li>
+<li><span>–</span><span>Ergänzt Financial, Tax und Legal Due Diligence, ersetzt sie nicht</span></li>
+</ul>
+</div>
+</div>
+<div class="steps">
+<div><strong>Erstgespräch</strong><span>Anlass, Umfang, Zugang</span></div>
+<div><strong>Prüfung</strong><span>In der Regel zehn Werktage</span></div>
+<div><strong>Befund</strong><span>Schriftlich und im Gespräch</span></div>
+</div>
+</div>
+</section>
+
+<section class="dark" aria-labelledby="muster-h">
+<div class="wrap">
+<div class="inner">
+<div>
+<h2 id="muster-h">Musterbefund</h2>
+<p>Ein Befund zu einem fiktiven Unternehmen. In zwei Minuten sehen Sie, was Sie bekommen.</p>
+</div>
+<a class="btn btn-light" href="mailto:mario@ljevar-executive.com?subject=Musterbefund">Per E-Mail anfordern</a>
+</div>
+</div>
+</section>
+
+<section id="ueber-mich" aria-labelledby="ueber-h">
+<div class="wrap pad">
+<div class="about">
+<div class="portrait">
+<img src="mario.jpg" alt="Porträt Mario Ljevar" width="220" height="275">
+</div>
+<div class="about-text">
+<p class="label">Über mich</p>
+<h2 id="ueber-h">Mario Ljevar, MSc</h2>
+<p>Ich habe Umsatzpläne über 20 Jahre selbst geschrieben, verantwortet und geliefert. Als Senior Vice President Sales bei Black Friday habe ich den Umsatz in vier Jahren mehr als verzwanzigfacht, ein Team von bis zu 35 Menschen aufgebaut und die Partnerschaften mit Axel Springer, BILD und ProSiebenSat.1 verantwortet.</p>
+<p>Ich kenne Pläne aus zwei Perspektiven: von dem, der sie liefern muss, und von dem, der sein Geld darauf setzt.</p>
+<p>Heute prüfe ich Umsatz- und Businesspläne und unterrichte Management und Unternehmensplanung.</p>
+<div class="cv">
+<div><span>seit 2007</span><span>Geschäftsführer, Living Interactive Labs GmbH, Wien</span></div>
+<div><span>2014–2018</span><span>Senior Vice President Sales, Black Friday GmbH</span></div>
+<div><span>2001–2007</span><span>Key Account und Commercial Management bei Tochter- und Beteiligungsgesellschaften von Liberty Global, Gruner + Jahr und Philips</span></div>
+<div><span>Lehre</span><span>Gastvortragender Lektor an der Universität Wien; Dozent für Management und Unternehmensplanung in der Erwachsenenbildung</span></div>
+<div><span>Ausbildung</span><span>MSc New Media Management, Donau-Universität Krems</span></div>
+<div><span>Sprachen</span><span>Deutsch, Englisch, Kroatisch, Serbisch, Bosnisch</span></div>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<section id="kontakt" class="white contact" aria-labelledby="kontakt-h">
+<div class="wrap pad">
+<p class="label">Kontakt</p>
+<h2 id="kontakt-h">Schildern Sie mir den Anlass in zwei Sätzen.</h2>
+<p style="margin:0;font-size:18px;color:var(--text);max-width:36em">Ich sage Ihnen innerhalb von 24 Stunden, ob eine Prüfung sinnvoll ist.</p>
+<div class="contact-links">
+<a href="mailto:mario@ljevar-executive.com">mario@ljevar-executive.com</a>
+<a href="tel:+4369919971737">+43 699 1997 1737</a>
+</div>
+</div>
+</section>
+
+<section id="impressum" class="legal" aria-labelledby="impressum-h">
+<div class="wrap pad">
+<h2 id="impressum-h">Impressum</h2>
+<p>ljevar-executive.com ist ein Angebot der Living Interactive Labs GmbH.</p>
+<p>Living Interactive Labs GmbH<br>Gestettengasse 12-2-21<br>1030 Wien, Österreich</p>
+<p>Firmenbuchnummer (FN): 305842 v<br>Firmenbuchgericht: Handelsgericht Wien<br>UID: ATU 63977557</p>
+<p>Geschäftsführer: Mario Ljevar, MSc<br>Gewerberechtlicher Geschäftsführer: Mario Ljevar, MSc</p>
+<p>E-Mail: <a href="mailto:mario@ljevar-executive.com">mario@ljevar-executive.com</a><br>Telefon: <a href="tel:+4369919971737">+43 699 1997 1737</a></p>
+<p>Mitgliedschaften: <a href="https://firmen.wko.at/living-interactive-labs-gmbh/wien/?firmaid=cff02fc4-c480-4db4-b668-3932c5ced767" target="_blank" rel="noopener">WKO Wien</a><br>Unternehmensgegenstand: FG Unternehmensberatung, Buchhaltung und Informationstechnologie</p>
+</div>
+</section>
+
+<section id="datenschutz" class="legal white" aria-labelledby="datenschutz-h">
+<div class="wrap pad">
+<h2 id="datenschutz-h">Datenschutz</h2>
+<h3>Verantwortlicher</h3>
+<p>Living Interactive Labs GmbH, Gestettengasse 12-2-21, 1030 Wien. Kontakt: <a href="mailto:mario@ljevar-executive.com">mario@ljevar-executive.com</a></p>
+<h3>Keine Cookies, kein Tracking</h3>
+<p>Diese Website setzt keine Cookies, verwendet keine Analyse- oder Werbedienste und lädt keine Inhalte von Dritten, auch keine Schriften. Damit der Hinweis zu Cookies nicht bei jedem Seitenaufruf erscheint, wird im Speicher Ihres Browsers für die Dauer der Sitzung vermerkt, dass Sie ihn geschlossen haben. Dieser Vermerk wird nicht übertragen.</p>
+<h3>Hosting</h3>
+<p>Die Website wird über GitHub Pages bereitgestellt (GitHub, Inc., USA). Beim Aufruf verarbeitet der Hosting-Anbieter technisch notwendige Daten wie Ihre IP-Adresse in Server-Protokollen, um die Seite auszuliefern und vor Missbrauch zu schützen. Rechtsgrundlage ist das berechtigte Interesse an einem sicheren Betrieb (Art. 6 Abs. 1 lit. f DSGVO). Die Übermittlung in die USA erfolgt auf Grundlage des Angemessenheitsbeschlusses der EU-Kommission zum EU-U.S. Data Privacy Framework, nach dem GitHub, Inc. zertifiziert ist.</p>
+<h3>Kontakt per E-Mail oder Telefon</h3>
+<p>Wenn Sie mich kontaktieren, verarbeite ich Ihre Angaben, um Ihre Anfrage zu beantworten (Art. 6 Abs. 1 lit. b DSGVO). Die Daten werden gelöscht, sobald sie dafür nicht mehr benötigt werden und keine gesetzlichen Aufbewahrungspflichten bestehen.</p>
+<h3>Ihre Rechte</h3>
+<p>Sie haben das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung, Datenübertragbarkeit und Widerspruch. Beschwerden können Sie an die Österreichische Datenschutzbehörde richten.</p>
+</div>
+</section>
+
+</main>
+
+<footer>
+<div class="wrap">
+<div class="inner">
+<span>© Mario Ljevar, MSc · Living Interactive Labs GmbH</span>
+<span style="display:flex;gap:24px"><a href="#impressum">Impressum</a><a href="#datenschutz">Datenschutz</a></span>
+</div>
+</div>
+</footer>
+
+<div id="notice" role="region" aria-label="Hinweis zu Cookies">
+<p>Diese Website setzt keine Cookies und verwendet kein Tracking. <a href="#datenschutz">Mehr dazu</a></p>
+<button type="button" id="notice-ok">Verstanden</button>
+</div>
+<script>
+(function(){
+  var n=document.getElementById('notice'), seen=false;
+  try{ seen = sessionStorage.getItem('hinweis-gesehen')==='1'; }catch(e){}
+  if(!seen){ n.style.display='flex'; }
+  document.getElementById('notice-ok').addEventListener('click',function(){
+    n.style.display='none';
+    try{ sessionStorage.setItem('hinweis-gesehen','1'); }catch(e){}
+  });
+})();
 </script>
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Mario Ljevar | Executive Interim Management &amp; Krisen-Sparring</title>
-<link rel="icon" type="image/png" href="/favicon.png">
-  
-  <meta name="description" content="Executive Sparring und Interim Management für Krisen, Turnarounds und operative Kalibrierung von Führungsteams.">
-  <meta property="og:title" content="Mario Ljevar | Executive Interim Management &amp; Krisen-Sparring">
-  <meta property="og:description" content="Externe Kalibrierung für Führungsteams in Krisensituationen. Klar, operativ und messbar.">
-  <meta property="og:type" content="website">
-  <meta property="og:url" content="https://ljevar-executive.com">
-  <meta property="og:image" content="https://ljevar-executive.com/preview.jpg">
-  <meta property="og:image:width" content="1200">
-  <meta property="og:image:height" content="630">
-
-  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;900&amp;display=swap" rel="stylesheet">
-
-  <style>
-    * { font-family: 'Inter', sans-serif; }
-    html, body { margin: 0; padding: 0; }
-    body { box-sizing: border-box; line-height: 1.5; }
-    .text-anthracite { color: #2a2a2a; }
-    .bg-anthracite { background-color: #2a2a2a; }
-
-    #impressum-modal {
-      display: none;
-      position: fixed;
-      top: 0;
-      left: 0;
-      width: 100%;
-      height: 100%;
-      background-color: rgba(0, 0, 0, 0.9);
-      z-index: 50;
-      align-items: center;
-      justify-content: center;
-    }
-
-    #impressum-content {
-      background-color: #000;
-      color: #fff;
-      border: 1px solid #333;
-      padding: 40px;
-      max-width: 600px;
-      width: 90%;
-      max-height: 90vh;
-      overflow-y: auto;
-      position: relative;
-    }
-
-    #close-modal {
-      position: absolute;
-      top: 20px;
-      right: 20px;
-      cursor: pointer;
-      font-size: 24px;
-      font-weight: bold;
-      color: #fff;
-    }
-  </style>
-
-  <script>
-    tailwind.config = {
-      theme: {
-        extend: {
-          colors: {
-            anthracite: '#2a2a2a',
-          }
-        }
-      }
-    }
-  </script>
- </head>
-
- <body class="h-full bg-black">
-  <div id="app-wrapper" class="w-full h-full overflow-auto">
-
-   <section id="hero-section" class="w-full min-h-screen bg-black flex items-center justify-center px-6 py-20 md:py-32">
-    <div class="max-w-5xl w-full">
-     <h1 id="hero-headline" class="text-white text-4xl md:text-6xl lg:text-7xl font-black leading-none tracking-tight mb-8 uppercase">
-      Die Angst ist nicht real.<br>
-      Die wirtschaftliche Gefahr schon.
-     </h1>
-
-     <p id="hero-subheadline" class="text-white text-lg md:text-xl lg:text-2xl font-normal leading-relaxed mb-12 max-w-4xl opacity-80">
-      Executive Sparring &amp; Interim Management für Krisen und Turnarounds. Wir beseitigen die biologische Ineffizienz in Ihrer Führungsetage, bevor sie das Unternehmen kostet.
-     </p>
-
-     <a href="mailto:mario@ljevar-executive.com?subject=Anfrage:%20Externe%20Kalibrierung" id="hero-button" class="inline-block bg-white text-black text-lg md:text-xl font-bold px-8 py-4 uppercase tracking-wide hover:bg-anthracite hover:text-white transition-colors duration-200">
-      Operatives Setup besprechen
-     </a>
-    </div>
-   </section>
-
-   <section id="problem-section" class="w-full bg-white px-6 py-20 md:py-32">
-    <div class="max-w-5xl mx-auto">
-     <h2 id="problem-headline" class="text-black text-3xl md:text-5xl lg:text-6xl font-black leading-tight tracking-tight mb-12 uppercase">
-      Warum Sanierungen wirklich scheitern (und warum "Mindset" die falsche Antwort ist)
-     </h2>
-
-     <div class="space-y-8 text-anthracite text-lg md:text-xl leading-relaxed">
-      <p>
-       Wenn ein Unternehmen in die Krise rutscht, scheitert der Turnaround fast nie an der falschen Strategie. Er scheitert an überhitzter Hardware auf C-Level. Wenn Führungskräfte im Dauer-Alarmzustand operieren, pumpt das Nervensystem Cortisol. Die Folge ist reine Biologie: Der präfrontale Kortex (Logik) schaltet ab, der Überlebensmodus übernimmt.
-      </p>
-
-      <div class="border-l-4 border-black pl-6 space-y-6">
-       <p><span class="font-bold text-black">Im Boardroom:</span> Ego-Kämpfe, Revierverhalten und irrationale, panikgesteuerte Entscheidungen.</p>
-       <p><span class="font-bold text-black">In der Belegschaft:</span> Die unbewussten Bedrohungssignale des Managements infizieren das Team. 78 % der Mitarbeiter verfallen in eine biologische Schockstarre ("Dienst nach Vorschrift"). Sie sind nicht illoyal – sie sind gelähmt.</p>
-      </div>
-
-      <p class="font-bold text-black text-xl md:text-2xl pt-4">
-       Teure Kultur-Workshops und psychologische Pflaster lösen dieses Problem nicht. Sie brauchen einen harten System-Reset.
-      </p>
-     </div>
-    </div>
-   </section>
-
-   <section id="solution-section" class="w-full bg-black px-6 py-20 md:py-32">
-    <div class="max-w-5xl mx-auto">
-     <h2 id="solution-headline" class="text-white text-3xl md:text-5xl lg:text-6xl font-black leading-tight tracking-tight mb-12 uppercase">
-      Corporate Bushido: Der Hardware-Reset für das Management
-     </h2>
-
-     <div class="space-y-8 text-white text-lg md:text-xl leading-relaxed opacity-90">
-      <p>
-       Mein Ansatz bringt das Management auf die Nulllinie. Emotionale Entkopplung bei 100 % operativer Präzision. Führen mit der Nüchternheit, als würde man auf das Kind eines guten Freundes aufpassen: Maximale Aufmerksamkeit, aber null Verstrickung des eigenen Egos. Wie bei Spezialeinheiten eliminieren wir die Reibung durch klare Protokolle.
-      </p>
-
-      <div class="space-y-6 pt-4">
-       <div class="border-l-4 border-white pl-6">
-        <p class="font-bold text-white mb-2">Phase 1: Die Hardware-Kalibrierung</p>
-        <p class="opacity-80">Cortisol-Management und Basis-Hygiene für Entscheider. Die Energie darf nicht im Ego-Kampf verbrennen, sondern muss in die Problemlösung fließen.</p>
-       </div>
-
-       <div class="border-l-4 border-white pl-6">
-        <p class="font-bold text-white mb-2">Phase 2: Daten statt Drama</p>
-        <p class="opacity-80">Wir etablieren ein striktes "Adjektiv-Fasten". Wir kommunizieren nur noch: Status, Impact, nächster mechanischer Schritt.</p>
-       </div>
-
-       <div class="border-l-4 border-white pl-6">
-        <p class="font-bold text-white mb-2">Phase 3: Die Kaskade nach unten</p>
-        <p class="opacity-80">Sobald die Bedrohungssignale von oben stoppen, löst sich die Lähmung der Belegschaft.</p>
-       </div>
-      </div>
-     </div>
-    </div>
-   </section>
-
-   <section id="authority-section" class="w-full bg-white px-6 py-20 md:py-32">
-    <div class="max-w-5xl mx-auto">
-     <h2 id="authority-headline" class="text-black text-3xl md:text-5xl lg:text-6xl font-black leading-tight tracking-tight mb-12 uppercase">
-      Der operative Eingriff. Keine PowerPoints. Keine Esoterik. Reine Systemarchitektur.
-     </h2>
-
-     <div class="space-y-8 text-anthracite text-lg md:text-xl leading-relaxed">
-     <p>
-       Ich war selbst der Fehler im System.
-      </p>
-      <p>
-       Mein Name ist <span class="font-bold text-black">Mario Ljevar</span>. Mit 20 Jahren operativer Führungserfahrung im Vertrieb und Krisenmanagement gehe ich als Interim-Manager (CSO/CRO) oder externer Sparringspartner in festgefahrene Strukturen.
-      </p>
-
-      <p>
-       Ich trenne die nackte Physik Ihres Unternehmens von der psychologischen Seifenoper. Ich entziehe dem Drama den Sauerstoff, kühle die Hardware Ihres Führungsteams herunter und bringe die PS wieder auf die Straße.
-      </p>
-
-      <p class="font-bold text-black text-xl md:text-2xl">
-       Ungeschönt, messbar, geräuschlos.
-      </p>
-
-      <div class="mt-8">
-       <a href="mailto:mario@ljevar-executive.com?subject=Anfrage:%20Externe%20Kalibrierung" id="authority-button" class="inline-block bg-black text-white text-lg md:text-xl font-bold px-8 py-4 uppercase tracking-wide hover:bg-anthracite transition-colors duration-200">
-        Jetzt Termin buchen
-       </a>
-      </div>
-     </div>
-    </div>
-   </section>
-
-   <section id="cta-section" class="w-full bg-black px-6 py-20 md:py-32">
-    <div class="max-w-5xl mx-auto">
-      <h2 id="cta-headline" class="text-white text-3xl md:text-5xl lg:text-6xl font-black leading-tight tracking-tight mb-12 uppercase">
-       Für Sanierer, Wirtschaftsanwälte und Entscheider
-      </h2>
-
-      <div class="space-y-8 text-white text-lg md:text-xl leading-relaxed opacity-90">
-        <p>
-         Sie sehen die Krise in den Bilanzen Ihrer Mandanten lange vor dem Markt. Sie haben die Firmen, die strategisch bluten – ich setze das operative Tourniquet.
-        </p>
-
-        <p>
-         Lassen Sie uns in 10 Minuten nüchtern evaluieren, ob Ihr aktueller Fall eine externe Kalibrierung benötigt.
-        </p>
-      </div>
-
-      <div class="mt-12 pt-8 border-t border-white border-opacity-20 flex flex-col md:flex-row justify-between items-start md:items-center">
-        <a href="mailto:mario@ljevar-executive.com?subject=Anfrage:%20Externe%20Kalibrierung" id="cta-button" class="inline-block bg-white text-black text-lg md:text-xl font-bold px-8 py-4 uppercase tracking-wide hover:bg-anthracite hover:text-white transition-colors duration-200 mb-8 md:mb-0">
-         Kontakt aufnehmen
-        </a>
-
-        <div class="text-white opacity-50 text-sm flex gap-4">
-          <span>© 2026 Mario Ljevar</span>
-          <span class="cursor-pointer hover:opacity-100 transition-opacity" onclick="document.getElementById('impressum-modal').style.display='flex'">Impressum</span>
-        </div>
-      </div>
-    </div>
-   </section>
-  </div>
-
-  <div id="impressum-modal">
-    <div id="impressum-content">
-      <div id="close-modal" onclick="document.getElementById('impressum-modal').style.display='none'">&times;</div>
-      <h3 class="text-2xl font-bold mb-6 uppercase">Impressum</h3>
-
-      <div class="space-y-4 text-sm opacity-80 leading-relaxed">
-        <p>
-         LJEVAR EXECUTIVE ist ein Service der<br>
-         Living Interactive Labs GmbH
-        </p>
-
-        <p>
-         Gestettengasse 12-2-21<br>
-         1030 Wien, Österreich
-        </p>
-
-        <p>
-         Firmenbuchnummer (FN): 305842 v<br>
-         Firmenbuchgericht: Handelsgericht Wien<br>
-         UID: ATU 63977557
-        </p>
-
-        <p>
-         Geschäftsführer: Mario Ljevar, MSc
-        </p>
-
-        <p>
-         E-Mail: office@living-ilabs.com<br>
-         Telefon: +43 699 1997 1737
-        </p>
-
-        <p>
-         Mitgliedschaften:
-         <a href="https://firmen.wko.at/living-interactive-labs-gmbh/wien/?firmaid=cff02fc4-c480-4db4-b668-3932c5ced767" target="_blank" style="text-decoration: underline;">
-          WKO Wien
-         </a>
-        </p>
-
-        <p>
-         Unternehmensgegenstand: Unternehmensberatung
-        </p>
-      </div>
-    </div>
-  </div>
-
-  <script>
-    window.onclick = function(event) {
-      const modal = document.getElementById('impressum-modal');
-      if (event.target == modal) {
-        modal.style.display = "none";
-      }
-    }
-  </script>
- </body>
+</body>
 </html>
